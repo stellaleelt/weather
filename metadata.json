@@ -1,0 +1,10 @@
+{
+  "name": "NEA Weather",
+  "description": "Hyper-local real-time weather forecasts, 2-hour nowcasts, 24-hour interval predictions, interactive rain radar, regional breakdowns, and air quality index.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
